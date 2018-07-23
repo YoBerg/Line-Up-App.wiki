@@ -55,14 +55,12 @@ A user opens the app, they would log in so line hosts can identify them. After d
 - Display line info.
 ​
 ## Week 5 - Finish Features
-[List of tasks to complete the implementation of features]
 - Manage lines.
 - Line functionality (people move up in line).
 - Notifications when you are at a certain spot in the line.
 - User test line creation and management.
 ​
 ## Week 6 - Polish
-[List of tasks needed to polish and ship to the app store]
 - Settings
 - Polish looks and details
 - Animations
