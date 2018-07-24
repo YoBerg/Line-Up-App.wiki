@@ -14,8 +14,27 @@ A user opens the app, they would log in so line hosts can identify them. After d
   - `UID: String`
 ​
 ## Views
-[What custom views do we need to create? Include pictures of your prototypes/sketches!]
-​
+- Main View
+  - Lets users find lines by location.
+  - Segue into other views (create a line, and show lines you're in).
+- ​Login View
+  - Introduce the user to the app (starter view).
+  - Allow the user to log in or register.
+- Found Lines View
+  - Displays lines based on name query.
+- Create Line View
+  - UI for user to input values for a new line.
+- Display Line Info View
+  - Displays Info about a specific line.
+  - Allow a user to join a line.
+- My Lines View
+  - Displays lines based on ownership by the user.
+- Manage Lines View
+  - Edit your own line.
+  - View info about your line.
+  - Move the line up a spot.
+  - Kick line members.
+  - Delete the line.
 ## Controllers
 - Main View Controller
   - Segues data from user to database for querying.
