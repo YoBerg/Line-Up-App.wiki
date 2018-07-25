@@ -12,6 +12,11 @@ A user opens the app, they would log in so line hosts can identify them. After d
 - `User` User Default Model
   - `username: String`
   - `UID: String`
+- `Line` Line Table Cell Model
+  - `name: String`
+  - `waitTime: Int`
+  - `members: Array`
+  - `creator: String`
 ​
 ## Views
 - Main View
@@ -62,7 +67,7 @@ A user opens the app, they would log in so line hosts can identify them. After d
 ## Other
 - Constants
   - Manages constants to reduce risk of misnamed strings.
-- UserService (perhaps)
+- UserService
   - To service the User model with Firebase
 ​
 # Weekly Milestone
