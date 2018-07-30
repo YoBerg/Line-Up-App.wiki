@@ -82,7 +82,9 @@ A user opens the app, they would log in so line hosts can identify them. After d
 - Manage lines.
 - Line functionality (people move up in line).
 - Notifications when you are at a certain spot in the line.
-- User test line creation and management.
+- Improve search algorithm.
+- User test line management.
+- Implement any user feedback.
 ​
 ## Week 6 - Polish
 - Settings
